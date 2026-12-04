@@ -150196,9 +150196,9 @@
         "zone_name": "Olazabal_SinCob",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150248,9 +150248,9 @@
         "zone_name": "Altaranito",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150292,9 +150292,9 @@
         "zone_name": "piramide",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150352,9 +150352,9 @@
         "zone_name": "F04N",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150436,9 +150436,9 @@
         "zone_name": "ironman",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150496,9 +150496,9 @@
         "zone_name": "Yane",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150540,9 +150540,9 @@
         "zone_name": "Zaranda",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150588,9 +150588,9 @@
         "zone_name": "F04Neste",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150632,9 +150632,9 @@
         "zone_name": "Ivania",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150680,9 +150680,9 @@
         "zone_name": "Garita_sur",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150732,9 +150732,9 @@
         "zone_name": "F2NO",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150776,9 +150776,9 @@
         "zone_name": "F3S_E",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150848,9 +150848,9 @@
         "zone_name": "F07N",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150916,9 +150916,9 @@
         "zone_name": "Fondo_mina",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -150988,9 +150988,9 @@
         "zone_name": "F3S-oeste",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151080,9 +151080,9 @@
         "zone_name": "F2NE",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151152,9 +151152,9 @@
         "zone_name": "Ex_zaranda",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151192,9 +151192,9 @@
         "zone_name": "PRETZEL_F6N",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151248,9 +151248,9 @@
         "zone_name": "F6NO",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151288,9 +151288,9 @@
         "zone_name": "F6NE",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
@@ -151328,9 +151328,9 @@
         "zone_name": "F4NO",
         "tipo": "zona_sin_cobertura",
         "load_date": "2/12/2026",
-        "fill": "#ff0000",
-        "fill-opacity": 0.35,
-        "stroke": "#ff0000",
+        "fill": "#ffffff",
+        "fill-opacity": 0.1,
+        "stroke": "#ffffff",
         "stroke-width": 2
       },
       "geometry": {
